@@ -103,7 +103,11 @@ window.ALEX_SITE_DATA = {
           "links": [
             {
               "label": "Working Paper",
-              "url": "https://storage.googleapis.com/deepmind-media/papers/organizing-intelligence.pdf"
+              "url": "https://arxiv.org/abs/2611.05417"
+            },
+            {
+              "label": "Essay",
+              "url": "https://institute.deepmind.com/essays/the-economics-of-intelligence/"
             }
           ]
         },
