@@ -37,7 +37,7 @@ window.ALEX_SITE_DATA = {
       },
       {
         "label": "CV",
-        "url": "s/CV-11.pdf?v=20261115",
+        "url": "s/CV-11.pdf?v=20261115b",
         "type": "external"
       },
       {
