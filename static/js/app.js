@@ -84,6 +84,10 @@
       .map((line, i) => `<div class="featured-line-item" data-editable="true" data-ref="LINE-${i + 1}">${line}</div>`)
       .join("");
 
+    const contactLineHtml = p.contactLine
+      ? `<p class="contact-line" data-editable="true" data-ref="CONTACT-LINE">${p.contactLine}</p>`
+      : "";
+
     const navLinksHtml = window.ALEX_SITE_DATA.sections
       .map(
         (s) => `<a href="#${s.id}"><span class="nav-num">${s.num}</span>${s.shortLabel || s.title}</a>`
@@ -107,6 +111,7 @@
       <div class="bio-block">
         <div class="bio-prose">${bioHtml}</div>
         ${featuredLinesHtml ? `<div class="featured-lines">${featuredLinesHtml}</div>` : ""}
+        ${contactLineHtml}
       </div>
 
       <nav class="minimal-nav" aria-label="Sections">
