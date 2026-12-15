@@ -15,7 +15,7 @@ window.ALEX_SITE_DATA = {
       },
       {
         "institution": "<a href=\"https://www.chicagobooth.edu/faculty/directory/i/alex-imas\" target=\"_blank\" rel=\"noopener\">UChicago Booth</a>",
-        "role": "Goetz Professor of Behavioral Science, Economics &amp; Applied AI <span class=\"leave-tag\">(On Leave)</span>",
+        "role": "Gerri and Rich Wong Family Professor of Behavioral Science, Economics &amp; Applied AI <span class=\"leave-tag\">(On Leave)</span>",
         "primary": true
       },
       {
