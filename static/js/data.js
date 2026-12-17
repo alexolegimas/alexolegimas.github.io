@@ -53,7 +53,7 @@ window.ALEX_SITE_DATA = {
       "Alex regularly writes essays on AI, technology, and economics on Substack at <a href=\"https://aleximas.substack.com/\" target=\"_blank\" rel=\"noopener\"><strong>Ghosts of Electricity ↗</strong></a>.",
       "Alex runs the <a href=\"https://alexolegimas.github.io/agi-economics-lab/\" target=\"_blank\" rel=\"noopener\"><strong>AGI Economics Lab at Google DeepMind ↗</strong></a>."
     ],
-    "contactLine": "For general questions and media inquiries, please contact Sophie Taylor at <a href=\"mailto:sophietaylor@google.com\">sophietaylor@google.com</a>."
+    "contactLine": "For general questions, speaking requests, or media inquiries, please use this <a href=\"https://forms.gle/oQH1DLN84HipRBoE8\" target=\"_blank\" rel=\"noopener\">inquiry form ↗</a>."
   },
   "sections": [
     {
