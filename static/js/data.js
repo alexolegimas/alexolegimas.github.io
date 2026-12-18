@@ -94,6 +94,26 @@ window.ALEX_SITE_DATA = {
       "items": [
         {
           "id": "AI1",
+          "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+          "coauthors": "with R. M. del Rio-Chanona, P. Aldighieri, J. Jacobs, and M. Codreanu",
+          "venue": "Working Paper",
+          "badges": [
+            "New Paper"
+          ],
+          "abstract": "The rapid speed of AI advancement raised concerns about whether the labor market can adapt quickly enough. In this paper, we examine how students are adjusting their career expectations and university study choices in recent years. We combine PISA (Programme for International Student Assessment) surveys from more than 50 countries, recording detailed demographics and occupations 15-year-olds expect to hold at age 30, with public data on undergraduate applications from 20 countries. Since 2022, teenagers' career expectations have moved away from AI-exposed occupations, falling 6% to 9% per standard deviation of exposure. In particular, we find a sizable decline in Computer Science and IT, and increases towards occupations in engineering, law, healthcare and skilled trades. The changes in expectations out of Computer Science are led by richer students and boys. Changes in university applications are lagging expectations: AI exposure tracks broad shifts less strongly than in PISA, but evidence from 2025 and 2026 suggests students are moving toward less AI-exposed degrees consistent with their beliefs. For example, in 2026, application shares in Computer Science fell by around a fifth relative to 2022, alongside rising demand for Engineering. These results suggest that entry-level workers adjust their human capital decisions in response to a changing economy. They also point to a new source of disparity: if more well-off students adjust earliest, and if these shifts align with future labor demand, the uneven adaptation could widen socioeconomic inequalities.",
+          "links": [
+            {
+              "label": "Working Paper",
+              "url": "https://arxiv.org/abs/2612.29231"
+            },
+            {
+              "label": "PDF",
+              "url": "https://arxiv.org/pdf/2612.29231"
+            }
+          ]
+        },
+        {
+          "id": "AI2",
           "title": "Organizing Intelligence",
           "coauthors": "with A. Koh and S. Legg",
           "venue": "Working Paper",
@@ -113,7 +133,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI2",
+          "id": "AI3",
           "title": "Economic Policy for AGI",
           "coauthors": "with J. Jacobs",
           "venue": "Working Paper",
@@ -133,7 +153,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI3",
+          "id": "AI4",
           "title": "AI in Science: Early Insights",
           "coauthors": "with M. Codreanu, J. Mateos-Garcia, et al.",
           "venue": "Working Paper",
@@ -157,7 +177,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI4",
+          "id": "AI5",
           "title": "Google's AI & Economy ATLAS v1.0: Mapping Gemini Usage in the Economy",
           "coauthors": "with Z. Iscenko, S. Strand, et al.",
           "venue": "Working Paper",
@@ -177,7 +197,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI5",
+          "id": "AI6",
           "title": "Agentic Interactions",
           "coauthors": "with K. Lee and S. Misra",
           "venue": "Working Paper",
@@ -193,7 +213,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI6",
+          "id": "AI7",
           "title": "Art and the Machine: Why People Devalue AI-Generated Creative Work",
           "coauthors": "with G. Mandel",
           "venue": "Working Paper",
@@ -209,7 +229,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI7",
+          "id": "AI8",
           "title": "Artificial Writing and Automated Detection",
           "coauthors": "with B. Jabarian",
           "venue": "Working Paper",
@@ -225,7 +245,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI8",
+          "id": "AI9",
           "title": "Social Dynamics of AI Adoption",
           "coauthors": "with L. Bursztyn, R. Jimenez-Duran, A. Leonard and C. Roth",
           "venue": "<strong><em>Proceedings of the National Academy of Sciences</em></strong>, 2026",
@@ -241,7 +261,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI9",
+          "id": "AI10",
           "title": "In Their Shoes: Empathy Through Information",
           "coauthors": "with M. Andries, L. Bursztyn, T. Chaney, and M. Djourelova",
           "venue": "<strong><em>Quarterly Journal of Economics</em></strong>, 2026",
@@ -254,7 +274,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI10",
+          "id": "AI11",
           "title": "Underreporting of AI use: The role of social desirability bias",
           "coauthors": "with A. Kale and Y. Ling",
           "venue": "<strong><em>CHI'26</em></strong>",
@@ -267,7 +287,7 @@ window.ALEX_SITE_DATA = {
           ]
         },
         {
-          "id": "AI11",
+          "id": "AI12",
           "title": "The Language of Discrimination: Using Experimental versus Observational Data",
           "coauthors": "with J. A. Bohren and M. Rosenberg",
           "venue": "<strong><em>American Economic Association: Papers and Proceedings</em></strong>, 2018",
